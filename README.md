@@ -1,3 +1,4 @@
+![Status](https://img.shields.io/badge/status-In%20Development-yellow)
 # 🏛 Procurement Management System
 
 A **Ruby on Rails** based Procurement Management System designed to demonstrate enterprise procurement workflows such as vendor management, product catalog management, tender lifecycle, role-based access control, and REST API development.
